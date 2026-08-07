@@ -50,6 +50,7 @@ data and enable user driven parameters for visualizations.`,
       "MongoDB",
       "Nodemailer",
       "git",
+      "github",
     ],
   },
 ];
